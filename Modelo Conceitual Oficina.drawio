@@ -1,0 +1,64 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0" version="28.2.7">
+  <diagram name="Página-1" id="uP7IAQo4P6Xg0jowSq6w">
+    <mxGraphModel dx="1034" dy="570" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="4Pd2RHLNOcLniH6VIPbH-1" value="&lt;div&gt;Cliente&lt;/div&gt;&lt;div&gt;- id_cliente (PK)&lt;/div&gt;&lt;div&gt;- nome&lt;/div&gt;&lt;div&gt;- telefone&lt;/div&gt;&lt;div&gt;- endereço&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry y="170" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="4Pd2RHLNOcLniH6VIPbH-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="4Pd2RHLNOcLniH6VIPbH-2" target="4Pd2RHLNOcLniH6VIPbH-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4Pd2RHLNOcLniH6VIPbH-2" value="&lt;div&gt;Veículo&lt;/div&gt;&lt;div&gt;- placa (PK)&lt;/div&gt;&lt;div&gt;- modelo&lt;/div&gt;&lt;div&gt;- marca&lt;/div&gt;&lt;div&gt;- ano&lt;/div&gt;&lt;div&gt;- id_cliente (FK)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry y="280" width="120" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="4Pd2RHLNOcLniH6VIPbH-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="4Pd2RHLNOcLniH6VIPbH-3" target="4Pd2RHLNOcLniH6VIPbH-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4Pd2RHLNOcLniH6VIPbH-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="4Pd2RHLNOcLniH6VIPbH-3" target="4Pd2RHLNOcLniH6VIPbH-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4Pd2RHLNOcLniH6VIPbH-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="4Pd2RHLNOcLniH6VIPbH-3" target="4Pd2RHLNOcLniH6VIPbH-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4Pd2RHLNOcLniH6VIPbH-3" value="&lt;div&gt;Ordem_Serviço&lt;/div&gt;&lt;div&gt;- numero_os (PK)&lt;/div&gt;&lt;div&gt;- data_emissao&lt;/div&gt;&lt;div&gt;- data_conclusao&lt;/div&gt;&lt;div&gt;- status&lt;/div&gt;&lt;div&gt;- valor_total&lt;/div&gt;&lt;div&gt;- id_veiculo (FK)&lt;/div&gt;&lt;div&gt;- id_equipe (FK)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="410" width="110" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="4Pd2RHLNOcLniH6VIPbH-4" value="Mecânico&#xa;- id_mecanico (PK)&#xa;- nome&#xa;- endereço&#xa;- especialidade&#xa;- id_equipe (FK)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="230" y="555" width="120" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="4Pd2RHLNOcLniH6VIPbH-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="4Pd2RHLNOcLniH6VIPbH-5" target="4Pd2RHLNOcLniH6VIPbH-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4Pd2RHLNOcLniH6VIPbH-5" value="&lt;div&gt;Equipe&lt;/div&gt;&lt;div&gt;- id_equipe (PK)&lt;/div&gt;&lt;div&gt;- nome&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="575" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4Pd2RHLNOcLniH6VIPbH-6" value="&lt;div&gt;Serviço&lt;/div&gt;&lt;div&gt;- id_servico (PK)&lt;/div&gt;&lt;div&gt;- descricao&lt;/div&gt;&lt;div&gt;- valor_mao_obra&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="190" y="210" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="4Pd2RHLNOcLniH6VIPbH-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="4Pd2RHLNOcLniH6VIPbH-7" target="4Pd2RHLNOcLniH6VIPbH-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4Pd2RHLNOcLniH6VIPbH-7" value="&lt;div&gt;Peça&lt;/div&gt;&lt;div&gt;- id_peca (PK)&lt;/div&gt;&lt;div&gt;- nome&lt;/div&gt;&lt;div&gt;- valor_unitario&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="365" y="500" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="4Pd2RHLNOcLniH6VIPbH-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="4Pd2RHLNOcLniH6VIPbH-8" target="4Pd2RHLNOcLniH6VIPbH-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4Pd2RHLNOcLniH6VIPbH-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="4Pd2RHLNOcLniH6VIPbH-8" target="4Pd2RHLNOcLniH6VIPbH-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4Pd2RHLNOcLniH6VIPbH-8" value="&lt;div&gt;Item_Serviço&lt;/div&gt;&lt;div&gt;- id_item_servico (PK)&lt;/div&gt;&lt;div&gt;- id_os (FK)&lt;/div&gt;&lt;div&gt;- id_servico (FK)&lt;/div&gt;&lt;div&gt;- quantidade&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="190" y="340" width="120" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="4Pd2RHLNOcLniH6VIPbH-9" value="&lt;div&gt;Item_Peça&lt;/div&gt;&lt;div&gt;- id_item_peca (PK)&lt;/div&gt;&lt;div&gt;- id_os (FK)&lt;/div&gt;&lt;div&gt;- id_peca (FK)&lt;/div&gt;&lt;div&gt;- quantidade&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="370" y="355" width="110" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="4Pd2RHLNOcLniH6VIPbH-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.99;entryY=0.64;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="4Pd2RHLNOcLniH6VIPbH-1" target="4Pd2RHLNOcLniH6VIPbH-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
